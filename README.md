@@ -15,10 +15,12 @@
 
 ### 💡 About Me
 
-- 🎓 Computer Science student at **JIIT Noida** (2024–28)
-- 💻 I love building intelligent systems that **interact, automate, and improve lives**
-- 🇮🇳 Mission-driven to use tech for **India's advancement in defense and wellness**
-- 🧪 Constantly experimenting with **AI, ML, automation, and hardware integration**
+- 🎓 Computer Science undergraduate at **JIIT Noida (2024–2028)**
+- 🤖 Passionate about **AI/ML, Deep Learning, Generative AI, and intelligent systems**
+- 💻 Enjoy building technology that **thinks, interacts, automates, and solves real-world problems**
+- ⚙️ Exploring the intersection of **AI, software engineering, automation, and hardware**
+- 🇮🇳 Driven by the vision of contributing to India's **technological self-reliance, defence, and societal advancement**
+- 🚀 Always learning, experimenting, and working towards turning ambitious ideas into meaningful innovations.
 
 ---
 
