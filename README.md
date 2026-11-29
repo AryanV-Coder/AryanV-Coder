@@ -1,5 +1,4 @@
 <h1 align="center">Hi, I'm Aryan Varshney 👋</h1>
-<h3 align="center">AI Tools Creator | AI/ML Developer | B.Tech CSE @ JIIT Noida</h3>
 
 <p align="center">
   <a href="https://aryan-varshney.vercel.app/">Portfolio</a> ·
@@ -29,7 +28,29 @@ I'm driven by the vision of contributing to India's **technological self-relianc
 
 ## Technologies
 
-Python · Java · Dart · C/C++ · Django · FastAPI · Flask · Flutter · Spring Boot · Streamlit · LangChain · MySQL · Gemini · OpenAI
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-blue?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-orange?style=flat-square&logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+
+**Frameworks & Tools**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter)
+![Spring%20Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**AI & APIs**
+
+![Google Gemini](https://img.shields.io/badge/Gemini-000000?style=flat-square&logo=google)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai)
 
 ## GitHub Streak
 
