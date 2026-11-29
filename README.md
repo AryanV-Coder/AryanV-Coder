@@ -26,7 +26,7 @@
 
 ### 🧩 Featured Projects
 
-#### 🚨 [Project Drishti — SwachhBharat](https://www.linkedin.com/posts/aryan-varshney-392446310_ai-computervision-yolo-ugcPost-7476698512487817216-m1Ck/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFNNvo8BUlNWWfI9Wt8DP6AnfFMni7f8X3A)
+#### 📹 [Project Drishti — SwachhBharat](https://www.linkedin.com/posts/aryan-varshney-392446310_ai-computervision-yolo-ugcPost-7476698512487817216-m1Ck/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFNNvo8BUlNWWfI9Wt8DP6AnfFMni7f8X3A)
 
 *Python, YOLOv8, DeepFace (Facenet512), FAISS, MediaPipe, SQLite, SMTP, SciPy*
 
