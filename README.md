@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Aryan Varshney 👋</h1>
+<h1 align="center">Namaste 🙏🏼 , I'm Aryan Varshney</h1>
 
 <p align="center">
   <a href="https://aryan-varshney.vercel.app/">Portfolio</a> ·
@@ -57,6 +57,18 @@ I'm driven by the vision of contributing to India's **technological self-relianc
 <p align="center">
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=AryanV-Coder&theme=transparent&hide_border=false&border_radius=5&date_format=M%20j%5B%2C%20Y%5D&ring=FF9933&fire=FF9933&currStreakLabel=138808&sideLabels=138808&dates=138808&currStreakNum=FF6600&sideNums=FF6600&background=0%2Cfff8f0%2Cffffff%2Cf0fff4&border=FF9933">
 </p>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AryanV-Coder&bg_color=ffffff&color=000080&line=ff9933&point=138808&area=true&hide_border=false&custom_title=Contribution%20Graph">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AryanV-Coder&bg_color=ffffff&color=000080&line=ff9933&point=138808&area=true&hide_border=false&custom_title=Contribution%20Graph">
+  <img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AryanV-Coder&bg_color=ffffff&color=000080&line=ff9933&point=138808&area=true&hide_border=false&custom_title=Contribution%20Graph">
+</picture>
+
+</div>
 
 <p align="center"><strong>Building for Impact. Innovating for Bharat. 🇮🇳</strong></p>
 
