@@ -1,8 +1,18 @@
-# Hi, I'm Aryan Varshney 👋
+<h1 align="center">Hi, I'm Aryan Varshney 👋</h1>
+<h3 align="center">AI Tools Creator | AI/ML Developer | B.Tech CSE @ JIIT Noida</h3>
 
-[Portfolio](https://aryan-varshney.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aryan-varshney-392446310/)
+<p align="center">
+  <a href="https://aryan-varshney.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/aryan-varshney-392446310/">LinkedIn</a>
+</p>
 
-Computer Science undergraduate at **JIIT Noida (2024–2028)**, building practical projects with AI/ML, computer vision, voice interfaces, and web and mobile technologies.
+<img align="right" alt="Coding animation" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+
+## About Me
+
+I'm a Computer Science undergraduate at **JIIT Noida (2024–2028)**, interested in AI/ML, computer vision, voice interfaces, and building software that solves practical problems. I enjoy exploring how AI, automation, and software engineering can create useful real-world tools.
+
+I'm driven by the vision of contributing to India's **technological self-reliance, defence, and societal advancement**—building for impact and innovating for Bharat. 🇮🇳
 
 ## Projects
 
@@ -20,3 +30,15 @@ Computer Science undergraduate at **JIIT Noida (2024–2028)**, building practic
 ## Technologies
 
 Python · Java · Dart · C/C++ · Django · FastAPI · Flask · Flutter · Spring Boot · Streamlit · LangChain · MySQL · Gemini · OpenAI
+
+## GitHub Streak
+
+<p align="center">
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=AryanV-Coder&theme=transparent&hide_border=false&border_radius=5&date_format=M%20j%5B%2C%20Y%5D&ring=FF9933&fire=FF9933&currStreakLabel=138808&sideLabels=138808&dates=138808&currStreakNum=FF6600&sideNums=FF6600&background=0%2Cfff8f0%2Cffffff%2Cf0fff4&border=FF9933">
+</p>
+
+<p align="center"><strong>Building for Impact. Innovating for Bharat. 🇮🇳</strong></p>
+
+<p align="center">
+  <img alt="Code for the Nation. Code for the Future." src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=100&section=footer&text=Code+for+the+Nation.+Code+for+the+Future.+🇮🇳&fontSize=20&fontColor=ffffff&animation=twinkling">
+</p>
