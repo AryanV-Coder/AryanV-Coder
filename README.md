@@ -24,7 +24,7 @@ I'm driven by the vision of contributing to India's **technological self-relianc
 - **[Stock Market Voice](https://www.linkedin.com/posts/aryan-varshney-392446310_voiceai-conversationalai-aiengineering-ugcPost-7483139049252352001-BkjW/)** — Voice agent that shares personalized stock updates over phone calls.
 - **[Vayu — Interactive Face Recognition Bot](https://github.com/AryanV-Coder/Vayu-InteractiveFaceRecognitionBot)** — Face recognition and personalized, real-time voice conversations.
 - **[JARVIS — Secret Key Extraction](https://github.com/AryanV-Coder/JARVIS-SecretKeyExtraction)** — Webcam-and-voice AI game where players try to uncover a secret key.
-- **[Project Narad : Customer Recovery Automation Tool](https://www.linkedin.com/posts/aryan-varshney-392446310_ai-automation-n8n-activity-7466010657302269953-WXOl?utm_source=share&utm_medium=member_desktop)** — AI-powered voice conversations that turn customer feedback into recovery actions.
+- **[Project Narad - Customer Recovery Automation Tool](https://www.linkedin.com/posts/aryan-varshney-392446310_ai-automation-n8n-activity-7466010657302269953-WXOl?utm_source=share&utm_medium=member_desktop)** — AI-powered voice conversations that turn customer feedback into recovery actions.
 - **[Sleep Debt Predictor](https://github.com/AryanV-Coder/SleepDebtPredictor)** ([Live demo](https://sleep-debt-predictor.vercel.app/)) — Estimates sleep debt from facial fatigue indicators and offers recovery suggestions.
 - **[Spy AI](https://github.com/AryanV-Coder/SpyAI)** — Searchable memory app for recording and finding details from conversations.
 - **[AI Calling](https://github.com/AryanV-Coder/AICalling)** — Voice-first app for real-time phone conversations with an AI assistant.
