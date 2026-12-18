@@ -32,17 +32,74 @@ I'm driven by the vision of contributing to India's **technological self-relianc
 
 ## Technical Skills
 
-**GenAI & LLMs:** Generative AI, Agentic AI, LLMs, RAG, Prompt Engineering, LangChain, LangGraph, FAISS, Embeddings
+**GenAI & LLMs**
 
-**ML & CV:** Machine Learning, Deep Learning, PyTorch, Scikit-learn, NLP, Computer Vision, YOLOv8, OpenCV, MediaPipe
+![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6D28D9?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0A7EA4?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-2F855A?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-1F2937?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-2563EB?style=flat-square)
 
-**Languages:** Python, Java, C, C++, Dart, SQL
+**ML & Computer Vision**
 
-**Security:** Cryptography (AES-256, RSA), SHA-256, Digital Forensics, Ransomware Detection, Cybersecurity
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-0A7EA4?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-2563EB?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=yolo&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
 
-**Backend & Databases:** FastAPI, Flask, Django, Spring Boot, REST APIs, WebSockets, PostgreSQL, MySQL, MongoDB, SQLite
+**Languages**
 
-**Tools & Frameworks:** Git, GitHub, Docker, Flutter, HuggingFace, Twilio, Supabase, n8n, Gemini API, Groq
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+**Security**
+
+![Cryptography](https://img.shields.io/badge/Cryptography-1F2937?style=flat-square)
+![AES-256](https://img.shields.io/badge/AES--256-1F2937?style=flat-square)
+![RSA](https://img.shields.io/badge/RSA-1F2937?style=flat-square)
+![SHA-256](https://img.shields.io/badge/SHA--256-1F2937?style=flat-square)
+![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-374151?style=flat-square)
+![Ransomware Detection](https://img.shields.io/badge/Ransomware_Detection-B91C1C?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-1F2937?style=flat-square)
+
+**Backend & Databases**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Tools & Frameworks**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
 ## GitHub Streak
 
